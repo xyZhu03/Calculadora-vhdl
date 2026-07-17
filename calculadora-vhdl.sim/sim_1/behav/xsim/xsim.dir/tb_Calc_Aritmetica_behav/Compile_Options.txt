@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "8" -L "xil_defaultlib" -L "secureip" --snapshot "tb_Calc_Aritmetica_behav" "xil_defaultlib.tb_Calc_Aritmetica" -log "elaborate.log" 

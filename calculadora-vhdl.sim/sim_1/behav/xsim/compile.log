@@ -1,0 +1,6 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Driver_OLED.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Driver_OLED'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Calculadora_Top.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Calculadora_Top'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sim_1/new/tb_Calculadora_Top.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Calculadora_Top'

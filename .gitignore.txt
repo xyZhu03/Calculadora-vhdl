@@ -1,0 +1,14 @@
+# Ignorar carpetas de compilación y simulación de Vivado
+*.jou
+*.log
+*.pb
+*.wdb
+*.wcfg
+*.str
+.Xil/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.cache/
+*.hbs

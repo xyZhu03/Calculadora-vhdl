@@ -1,0 +1,506 @@
+
+*** Running vivado
+    with args -log Calculadora_Top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Calculadora_Top.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Thu May 14 18:53:13 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source Calculadora_Top.tcl -notrace
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 526.418 ; gain = 221.363
+Command: read_checkpoint -auto_incremental -incremental C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/utils_1/imports/synth_1/Calculadora_Top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/utils_1/imports/synth_1/Calculadora_Top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Calculadora_Top -part xc7a35ticpg236-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticpg236-1L
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1416
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1262.582 ; gain = 542.797
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Calculadora_Top' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Calculadora_Top.vhd:27]
+INFO: [Synth 8-638] synthesizing module 'Antirrebote' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Antirrebote.vhd:16]
+	Parameter TIEMPO_ESPERA bound to: 10 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Antirrebote' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Antirrebote.vhd:16]
+INFO: [Synth 8-638] synthesizing module 'Escaner_Teclado' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Escaner_Teclado.vhd:15]
+INFO: [Synth 8-226] default block is never used [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Escaner_Teclado.vhd:26]
+INFO: [Synth 8-256] done synthesizing module 'Escaner_Teclado' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Escaner_Teclado.vhd:15]
+INFO: [Synth 8-638] synthesizing module 'Calc_Fisica' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Calc_Aritmetica.vhd:26]
+	Parameter N bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'ALU_Sum_Resta_Inst' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Calc_Aritmetica.vhd:99]
+INFO: [Synth 8-638] synthesizing module 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:12]
+	Parameter N bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-638] synthesizing module 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'Sumador_Completo' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:12]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-256] done synthesizing module 'Sum_Res_Nb' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:12]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'Multiplicador_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:4' bound to instance 'ALU_Mult_Inst' of component 'Multiplicador_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Calc_Aritmetica.vhd:100]
+INFO: [Synth 8-638] synthesizing module 'Multiplicador_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:11]
+	Parameter N bound to: 8 - type: integer 
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Comp2_A' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:36]
+INFO: [Synth 8-638] synthesizing module 'Sum_Res_Nb__parameterized1' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:12]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-256] done synthesizing module 'Sum_Res_Nb__parameterized1' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:12]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Comp2_B' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:40]
+	Parameter N bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Adder_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:67]
+	Parameter N bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Adder_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:67]
+	Parameter N bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Adder_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:67]
+	Parameter N bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Adder_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:67]
+	Parameter N bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Adder_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:67]
+	Parameter N bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Adder_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:67]
+	Parameter N bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Adder_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:67]
+	Parameter N bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Comp2_Res' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:77]
+INFO: [Synth 8-256] done synthesizing module 'Multiplicador_Nb' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd:11]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'Divisor_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:4' bound to instance 'ALU_Div_Inst' of component 'Divisor_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Calc_Aritmetica.vhd:101]
+INFO: [Synth 8-638] synthesizing module 'Divisor_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:13]
+	Parameter N bound to: 8 - type: integer 
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Comp2_A' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:40]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Comp2_B' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:43]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Restador_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:80]
+INFO: [Synth 8-638] synthesizing module 'Sum_Res_Nb__parameterized4' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:12]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-3491] module 'Sumador_Completo' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd:4' bound to instance 'FA' of component 'Sumador_Completo' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:34]
+INFO: [Synth 8-256] done synthesizing module 'Sum_Res_Nb__parameterized4' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:12]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Restador_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:80]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Restador_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:80]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Restador_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:80]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Restador_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:80]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Restador_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:80]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Restador_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:80]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Restador_i' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:80]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'Sum_Res_Nb' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd:4' bound to instance 'Comp2_Q' of component 'Sum_Res_Nb' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:92]
+INFO: [Synth 8-256] done synthesizing module 'Divisor_Nb' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:13]
+INFO: [Synth 8-3491] module 'Potencia_Secuencial' declared at 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Potencia_secuencial.vhd:5' bound to instance 'ALU_Pot_Inst' of component 'Potencia_Secuencial' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Calc_Aritmetica.vhd:104]
+INFO: [Synth 8-638] synthesizing module 'Potencia_Secuencial' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Potencia_secuencial.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'Potencia_Secuencial' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Potencia_secuencial.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'Calc_Fisica' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Calc_Aritmetica.vhd:26]
+INFO: [Synth 8-638] synthesizing module 'Bin2BCD' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Bin2BCD.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'Bin2BCD' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Bin2BCD.vhd:16]
+INFO: [Synth 8-638] synthesizing module 'Formateador_LCD' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Formateador_LCD.vhd:25]
+INFO: [Synth 8-256] done synthesizing module 'Formateador_LCD' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Formateador_LCD.vhd:25]
+INFO: [Synth 8-638] synthesizing module 'Driver_OLED' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Driver_OLED.vhd:19]
+INFO: [Synth 8-638] synthesizing module 'Memoria_ASCII' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Memoria_ASCII.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'Memoria_ASCII' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Memoria_ASCII.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'Driver_OLED' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Driver_OLED.vhd:19]
+INFO: [Synth 8-638] synthesizing module 'Controlador_7Seg' [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Controlador_7Seg.vhd:19]
+INFO: [Synth 8-226] default block is never used [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Controlador_7Seg.vhd:39]
+INFO: [Synth 8-226] default block is never used [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Controlador_7Seg.vhd:48]
+INFO: [Synth 8-256] done synthesizing module 'Controlador_7Seg' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Controlador_7Seg.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'Calculadora_Top' (0#1) [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Calculadora_Top.vhd:27]
+WARNING: [Synth 8-3936] Found unconnected internal register 'Gen_Etapas[1].P_reg[1]' and it is trimmed from '8' to '7' bits. [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:68]
+WARNING: [Synth 8-3936] Found unconnected internal register 'Gen_Etapas[2].P_reg[2]' and it is trimmed from '8' to '7' bits. [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:68]
+WARNING: [Synth 8-3936] Found unconnected internal register 'Gen_Etapas[3].P_reg[3]' and it is trimmed from '8' to '7' bits. [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:68]
+WARNING: [Synth 8-3936] Found unconnected internal register 'Gen_Etapas[4].P_reg[4]' and it is trimmed from '8' to '7' bits. [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:68]
+WARNING: [Synth 8-3936] Found unconnected internal register 'Gen_Etapas[5].P_reg[5]' and it is trimmed from '8' to '7' bits. [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:68]
+WARNING: [Synth 8-3936] Found unconnected internal register 'Gen_Etapas[6].P_reg[6]' and it is trimmed from '8' to '7' bits. [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:68]
+WARNING: [Synth 8-3936] Found unconnected internal register 'Gen_Etapas[7].P_reg[7]' and it is trimmed from '8' to '7' bits. [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd:57]
+WARNING: [Synth 8-6014] Unused sequential element s_btnD_reg_reg was removed.  [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sources_1/new/Calculadora_Top.vhd:72]
+WARNING: [Synth 8-7129] Port fase_Res in module Formateador_LCD is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1400.754 ; gain = 680.969
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1400.754 ; gain = 680.969
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1400.754 ; gain = 680.969
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.035 . Memory (MB): peak = 1400.754 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/constrs_1/new/Basys3_constrain.xdc]
+Finished Parsing XDC File [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/constrs_1/new/Basys3_constrain.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/constrs_1/new/Basys3_constrain.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Calculadora_Top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Calculadora_Top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1471.684 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1471.684 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1471.684 ; gain = 751.898
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticpg236-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1471.684 ; gain = 751.898
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1471.684 ; gain = 751.898
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'estado_reg' in module 'Potencia_Secuencial'
+INFO: [Synth 8-802] inferred FSM for state register 'estado_actual_reg' in module 'Calc_Fisica'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+                    idle |                               00 |                               00
+              calculando |                               01 |                               01
+              finalizado |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'estado_reg' using encoding 'sequential' in module 'Potencia_Secuencial'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  leer_a |                              111 |                              000
+        esperar_soltar_a |                              001 |                              001
+                 leer_op |                              110 |                              010
+       esperar_soltar_op |                              101 |                              011
+                  leer_b |                              100 |                              100
+        esperar_potencia |                              011 |                              101
+             mostrar_res |                              010 |                              110
+      esperar_soltar_res |                              000 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'estado_actual_reg' using encoding 'sequential' in module 'Calc_Fisica'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1471.684 ; gain = 751.898
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 26    
+	   2 Input   24 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 3     
+	   2 Input    8 Bit       Adders := 4     
+	   2 Input    6 Bit       Adders := 3     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 4     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 770   
++---Registers : 
+	              512 Bit    Registers := 1     
+	               32 Bit    Registers := 1     
+	               24 Bit    Registers := 1     
+	               16 Bit    Registers := 4     
+	                8 Bit    Registers := 7     
+	                6 Bit    Registers := 5     
+	                5 Bit    Registers := 3     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 5     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 39    
++---Muxes : 
+	   4 Input   32 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 22    
+	   2 Input   24 Bit        Muxes := 4     
+	   2 Input   19 Bit        Muxes := 1     
+	   2 Input   18 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 5     
+	   7 Input   16 Bit        Muxes := 1     
+	   8 Input   16 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 3     
+	   2 Input   11 Bit        Muxes := 3     
+	   2 Input   10 Bit        Muxes := 4     
+	   2 Input    9 Bit        Muxes := 6     
+	   2 Input    8 Bit        Muxes := 25    
+	   4 Input    8 Bit        Muxes := 1     
+	   8 Input    8 Bit        Muxes := 1     
+	   6 Input    8 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 12    
+	   8 Input    7 Bit        Muxes := 1     
+	   5 Input    7 Bit        Muxes := 3     
+	   6 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 12    
+	   4 Input    6 Bit        Muxes := 1     
+	   5 Input    6 Bit        Muxes := 3     
+	   8 Input    6 Bit        Muxes := 18    
+	   2 Input    5 Bit        Muxes := 9     
+	   5 Input    5 Bit        Muxes := 5     
+	   4 Input    5 Bit        Muxes := 5     
+	   3 Input    5 Bit        Muxes := 1     
+	   8 Input    5 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 4     
+	   2 Input    4 Bit        Muxes := 12    
+	   3 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 4     
+	   8 Input    3 Bit        Muxes := 1     
+	  19 Input    3 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 4     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 44    
+	   4 Input    1 Bit        Muxes := 8     
+	   6 Input    1 Bit        Muxes := 2     
+	   8 Input    1 Bit        Muxes := 9     
+	  19 Input    1 Bit        Muxes := 17    
+	   7 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP acumulador0, operation Mode is: A2*B2.
+DSP Report: register base_reg is absorbed into DSP acumulador0.
+DSP Report: register acumulador0 is absorbed into DSP acumulador0.
+DSP Report: operator acumulador0 is absorbed into DSP acumulador0.
+WARNING: [Synth 8-7129] Port Res_val[14] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[13] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[12] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[11] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[10] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[9] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[8] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[7] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[6] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[5] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[4] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[3] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[2] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[1] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Res_val[0] in module Formateador_LCD is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fase_Res in module Formateador_LCD is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1595.949 ; gain = 876.164
+---------------------------------------------------------------------------------
+ Sort Area is  acumulador0_0 : 0 0 : 841 841 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+--------------+---------------+----------------+
+|Module Name | RTL Object   | Depth x Width | Implemented As | 
++------------+--------------+---------------+----------------+
+|Driver_OLED | return_state | 32x5          | LUT            | 
+|Driver_OLED | INIT_CMDS[0] | 32x8          | LUT            | 
+|Driver_OLED | return_state | 32x5          | LUT            | 
+|Driver_OLED | INIT_CMDS[0] | 32x8          | LUT            | 
++------------+--------------+---------------+----------------+
+
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name         | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Potencia_Secuencial | A2*B2       | 16     | 8      | -      | -      | 24     | 1    | 1    | -    | -    | -     | 0    | 0    | 
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1643.672 ; gain = 923.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:39 ; elapsed = 00:00:40 . Memory (MB): peak = 1824.516 ; gain = 1104.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1824.516 ; gain = 1104.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1951.727 ; gain = 1231.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1951.727 ; gain = 1231.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1951.727 ; gain = 1231.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1951.727 ; gain = 1231.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1951.727 ; gain = 1231.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1951.727 ; gain = 1231.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name         | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Potencia_Secuencial | A'*B'       | 30     | 18     | -      | -      | 24     | 1    | 1    | -    | -    | -     | 0    | 0    | 
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |BUFG    |     1|
+|2     |CARRY4  |   388|
+|3     |DSP48E1 |     1|
+|4     |LUT1    |    94|
+|5     |LUT2    |  1203|
+|6     |LUT3    |   131|
+|7     |LUT4    |   263|
+|8     |LUT5    |   450|
+|9     |LUT6    |  1022|
+|10    |MUXF7   |    12|
+|11    |MUXF8   |     1|
+|12    |FDCE    |    37|
+|13    |FDPE    |     3|
+|14    |FDRE    |   404|
+|15    |FDSE    |     4|
+|16    |IBUF    |    16|
+|17    |OBUF    |    38|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1951.727 ; gain = 1231.941
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 16 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:36 ; elapsed = 00:00:43 . Memory (MB): peak = 1951.727 ; gain = 1161.012
+Synthesis Optimization Complete : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1951.727 ; gain = 1231.941
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 1960.902 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 402 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1964.617 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: d23ef8bb
+INFO: [Common 17-83] Releasing license: Synthesis
+118 Infos, 25 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:45 ; elapsed = 00:00:49 . Memory (MB): peak = 1964.617 ; gain = 1433.852
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1964.617 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.runs/synth_1/Calculadora_Top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Calculadora_Top_utilization_synth.rpt -pb Calculadora_Top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu May 14 18:54:10 2026...

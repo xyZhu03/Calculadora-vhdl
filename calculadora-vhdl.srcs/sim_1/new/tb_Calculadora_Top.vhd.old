@@ -1,0 +1,135 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity tb_Calculadora_Top is
+-- Un testbench no tiene puertos
+end tb_Calculadora_Top;
+
+architecture behavior of tb_Calculadora_Top is
+
+    -- 1. Declaracion del componente principal
+    component Calculadora_Top
+    Port ( 
+        clk  : in  STD_LOGIC;
+        sw   : in  STD_LOGIC_VECTOR (4 downto 0);
+        btnU : in  STD_LOGIC;
+        btnC : in  STD_LOGIC;
+        btnD : in  STD_LOGIC;
+        led  : out STD_LOGIC_VECTOR (15 downto 0)
+    );
+    end component;
+
+    -- 2. Declaracion de senales internas
+    signal clk  : std_logic := '0';
+    signal sw   : std_logic_vector(4 downto 0) := (others => '0');
+    signal btnU : std_logic := '0';
+    signal btnC : std_logic := '0';
+    signal btnD : std_logic := '0';
+    signal led  : std_logic_vector(15 downto 0);
+
+    -- Constante de tiempo para el reloj a 100MHz
+    constant clk_period : time := 10 ns;
+
+begin
+
+    -- 3. Instanciacion (Mapeo de puertos)
+    uut: Calculadora_Top PORT MAP (
+        clk  => clk,
+        sw   => sw,
+        btnU => btnU,
+        btnC => btnC,
+        btnD => btnD,
+        led  => led
+    );
+
+    -- 4. Proceso generador del reloj
+    clk_process :process
+    begin
+        clk <= '0'; wait for clk_period/2;
+        clk <= '1'; wait for clk_period/2;
+    end process;
+
+    -- 5. Proceso de estimulos (Simulacion del usuario)
+    stim_proc: process
+    begin		
+        -- RESET INICIAL (Mantenemos 500ns para asegurar que se lee)
+        btnD <= '1'; 
+        wait for 500 ns; 
+        btnD <= '0'; 
+        wait for 500 ns;
+
+        -- =====================================================
+        -- PRUEBA 1: 8 + 0
+        -- =====================================================
+        
+        -- A) Poner operando A: 8 (binario 01000)
+        sw <= "01000"; 
+        wait for 100 ns;
+        btnU <= '1'; 
+        wait for 500 ns; -- Pulsacion larga para pasar el antirrebote
+        btnU <= '0'; 
+        wait for 500 ns; -- Tiempo para que la maquina cambie de estado
+        
+        -- B) Poner operador: SUMA (binario 00000)
+        sw <= "00000"; 
+        wait for 100 ns;
+        btnU <= '1'; 
+        wait for 500 ns; 
+        btnU <= '0'; 
+        wait for 500 ns;
+        
+        -- C) Poner operando B: 0 (binario 00000) e Igual (=)
+        sw <= "00000"; 
+        wait for 100 ns;
+        btnC <= '1';     -- Boton Igual
+        wait for 500 ns; 
+        btnC <= '0'; 
+        
+        -- Esperamos a que la ALU calcule. 
+        -- Resultado esperado en LEDs: 8 (Hexadecimal: 0008)
+        wait for 2000 ns;
+
+
+        -- =====================================================
+        -- PRUEBA 2: 4 - 9 (Resultado Negativo: -5)
+        -- =====================================================
+        
+        -- Reset para limpiar la maquina antes de la nueva operacion
+        btnD <= '1'; 
+        wait for 500 ns; 
+        btnD <= '0'; 
+        wait for 500 ns;
+
+        -- A) Poner operando A: 4 (binario 00100)
+        sw <= "00100"; 
+        wait for 100 ns;
+        btnU <= '1'; 
+        wait for 500 ns; 
+        btnU <= '0';
+        wait for 500 ns;
+        
+        -- B) Poner operador: RESTA (Codigo "01" -> sw = 00001)
+        sw <= "00001"; 
+        wait for 100 ns;
+        btnU <= '1'; 
+        wait for 500 ns; 
+        btnU <= '0';
+        wait for 500 ns;
+        
+        -- C) Poner operando B: 9 (binario 01001) e Igual (=)
+        sw <= "01001"; 
+        wait for 100 ns;
+        btnC <= '1'; 
+        wait for 500 ns; 
+        btnC <= '0';
+        
+        -- Esperamos a que la ALU calcule.
+        -- Resultado esperado: -5 (Complemento a 2: 11111011 -> Hexadecimal: 00FB)
+        wait for 2000 ns;
+
+        -- Fin de la simulacion (Fuerza la detencion de Vivado)
+        assert false report "Pruebas terminadas. Revisa las senales LED." severity failure;
+        wait;
+    end process;
+
+end behavior;

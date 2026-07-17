@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+Note: Iniciando prueba: 10 + 5 con switches
+Time: 9000100 ns  Iteration: 0  Process: /tb_Calculadora_Top/stim_proc  File: C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sim_1/new/tb_Calculadora_Top.vhd
+Note: Iniciando prueba: Pulsar tecla 1 en el teclado matricial
+Time: 34000100 ns  Iteration: 0  Process: /tb_Calculadora_Top/stim_proc  File: C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sim_1/new/tb_Calculadora_Top.vhd
+Note: Simulación de todas las interfaces completada
+Time: 45000100 ns  Iteration: 0  Process: /tb_Calculadora_Top/stim_proc  File: C:/Users/sacod/Desktop/calculadora-vhdl/calculadora-vhdl.srcs/sim_1/new/tb_Calculadora_Top.vhd
+INFO: xsimkernel Simulation Memory Usage: 20604 KB (Peak: 20604 KB), Simulation CPU Usage: 27655 ms

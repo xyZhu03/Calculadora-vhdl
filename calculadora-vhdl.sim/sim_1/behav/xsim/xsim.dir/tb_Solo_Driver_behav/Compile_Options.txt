@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "8" -L "xil_defaultlib" -L "secureip" --snapshot "tb_Solo_Driver_behav" "xil_defaultlib.tb_Solo_Driver" -log "elaborate.log" 

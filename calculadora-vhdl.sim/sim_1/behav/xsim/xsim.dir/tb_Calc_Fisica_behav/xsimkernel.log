@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_Calc_Fisica_behav/xsimk -simmode gui -wdb tb_Calc_Fisica_behav.wdb -simrunnum 0 -socket 45941
+Design successfully loaded
+Design Loading Memory Usage: 200300 KB (Peak: 200420 KB)
+Design Loading CPU Usage: 1140 ms
+Simulation completed
+Simulation Memory Usage: 290236 KB (Peak: 339568 KB)
+Simulation CPU Usage: 1140 ms

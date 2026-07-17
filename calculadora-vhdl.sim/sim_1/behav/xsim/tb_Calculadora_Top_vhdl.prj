@@ -1,0 +1,21 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Antirrebote.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Bin2BCD.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Calc_Aritmetica.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Escaner_Teclado.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Formateador_LCD.vhd" \
+"../../../../calculadora-vhdl.srcs/sim_1/new/tb_Solo_Formateador.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Memoria_ASCII.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Driver_OLED.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Controlador_7Seg.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Calculadora_Top.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Divisor_Nb.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Multiplicador_Nb.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Potencia_secuencial.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Sum_Res_8b.vhd" \
+"../../../../calculadora-vhdl.srcs/sources_1/new/Sumador_Completo.vhd" \
+"../../../../calculadora-vhdl.srcs/sim_1/new/tb_Calculadora_Top.vhd" \
+
+# Do not sort compile order
+nosort
