@@ -1,7 +1,0 @@
-Running: xsim.dir/tb_Solo_Driver_behav/xsimk -simmode gui -wdb tb_Solo_Driver_behav.wdb -simrunnum 0 -socket 35061
-Design successfully loaded
-Design Loading Memory Usage: 199296 KB (Peak: 199416 KB)
-Design Loading CPU Usage: 1210 ms
-Simulation completed
-Simulation Memory Usage: 297424 KB (Peak: 346756 KB)
-Simulation CPU Usage: 1410 ms

@@ -1,7 +1,0 @@
-Running: xsim.dir/tb_Teclado_ALU_Nativo_behav/xsimk -simmode gui -wdb tb_Teclado_ALU_Nativo_behav.wdb -simrunnum 0 -socket 36483
-Design successfully loaded
-Design Loading Memory Usage: 199844 KB (Peak: 199852 KB)
-Design Loading CPU Usage: 1170 ms
-Simulation completed
-Simulation Memory Usage: 298204 KB (Peak: 347304 KB)
-Simulation CPU Usage: 7150 ms

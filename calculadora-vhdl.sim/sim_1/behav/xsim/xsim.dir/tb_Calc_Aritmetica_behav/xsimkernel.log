@@ -1,7 +1,0 @@
-Running: xsim.dir/tb_Calc_Aritmetica_behav/xsimk -simmode gui -wdb tb_Calc_Aritmetica_behav.wdb -simrunnum 0 -socket 56051
-Design successfully loaded
-Design Loading Memory Usage: 200288 KB (Peak: 200408 KB)
-Design Loading CPU Usage: 1150 ms
-Simulation completed
-Simulation Memory Usage: 290224 KB (Peak: 339556 KB)
-Simulation CPU Usage: 1160 ms

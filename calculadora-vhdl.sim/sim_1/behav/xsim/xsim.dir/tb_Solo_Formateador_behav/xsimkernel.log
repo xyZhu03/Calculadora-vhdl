@@ -1,7 +1,0 @@
-Running: xsim.dir/tb_Solo_Formateador_behav/xsimk -simmode gui -wdb tb_Solo_Formateador_behav.wdb -simrunnum 0 -socket 53031
-Design successfully loaded
-Design Loading Memory Usage: 199832 KB (Peak: 199840 KB)
-Design Loading CPU Usage: 1180 ms
-Simulation completed
-Simulation Memory Usage: 298192 KB (Peak: 347292 KB)
-Simulation CPU Usage: 1190 ms
